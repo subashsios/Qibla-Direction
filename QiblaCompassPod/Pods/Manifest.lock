@@ -1,0 +1,16 @@
+PODS:
+  - Adhan (1.4.0)
+
+DEPENDENCIES:
+  - Adhan
+
+SPEC REPOS:
+  trunk:
+    - Adhan
+
+SPEC CHECKSUMS:
+  Adhan: a14251a1dc1aa9cb9097db183cefbbdd8b736ea2
+
+PODFILE CHECKSUM: c5835442d4e4134431edffd7157cf1e09ef7a824
+
+COCOAPODS: 1.16.2
